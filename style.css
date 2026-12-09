@@ -74,8 +74,8 @@ dialog {
     justify-content: space-around;
 }
 
-.close-button {
-    align-self: self-end;
+.close-button,
+.submit-button {
     font-size: 1.5rem;
     margin: 1rem 2rem;
     padding: 1.5rem;
@@ -86,7 +86,12 @@ dialog {
     transition: transform 0.5s;
 }
 
-.close-button:hover {
+.buttons {
+    display: flex;
+}
+
+.close-button:hover,
+.submit-button:hover {
     cursor: pointer;
     transform: scale(1.05);
 }

@@ -19,7 +19,7 @@
 
                 <dialog id="add-book">
                     <div class="flex-container">
-                        <form>
+                        <form id="add-book-form">
                             <div class="form-row">
                                 <label for="book-title">Book title:</label>
                                 <input type="text" 
@@ -48,7 +48,10 @@
                                 <label for="not-read">Not read</label>
                             </div>
                         </form>
-                        <button class="close-button" commandfor="add-book" command="close">Cancel</button>
+                        <div class="buttons">
+                            <button type="submit" class="submit-button" form="add-book-form">Add book</button>
+                            <button class="close-button" commandfor="add-book" command="close">Cancel</button>
+                        </div>
                     </div>
                 </dialog>
             </main>
