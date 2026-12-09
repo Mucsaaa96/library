@@ -1,4 +1,5 @@
 const myLibrary = [];
+const submitButton = document.querySelector(".submit-button");
 
 function Book(title, author, pages, read) {
     if(!new.target) {
@@ -37,6 +38,8 @@ function handleInput(event) {
     const bookAuthor = document.querySelector("#book-author");
     const pages = document.querySelector("#pages");
     const read = document.querySelector('input[name="read"]');
+    
+    addBookToLibrary(bookTitle.value, bookAuthor.value, pages.value, read.value);
 }
 
 addBookToLibrary("The Hobbit", "J.R.R. Tolkien", 295, "not read");
@@ -51,4 +54,5 @@ addBookToLibrary("Romeo and Juliet", "William Shakespeare", 141, "read");
 
 
 displayBooks();
+submitButton.addEventListener("click", handleInput);
 
