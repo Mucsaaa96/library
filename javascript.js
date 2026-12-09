@@ -30,6 +30,15 @@ function displayBooks() {
     })
 }
 
+function handleInput(event) {
+    event.preventDefault();
+
+    const bookTitle = document.querySelector("#book-title");
+    const bookAuthor = document.querySelector("#book-author");
+    const pages = document.querySelector("#pages");
+    const read = document.querySelector('input[name="read"]');
+}
+
 addBookToLibrary("The Hobbit", "J.R.R. Tolkien", 295, "not read");
 addBookToLibrary("Harry Potter and the Philosopher's Stone", "J. K. Rowling", 223, "read");
 addBookToLibrary("Carrie", "Stephen King", 253, "read");
